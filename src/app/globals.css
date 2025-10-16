@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #ffffff - LinkedIn white */
+    --foreground: 0 0% 0%; /* #000000 - LinkedIn black */
+    --card: 0 0% 100%; /* #ffffff - LinkedIn white */
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 208 100% 35%; /* #0077B5 - LinkedIn blue */
+    --primary-foreground: 0 0% 100%; /* #ffffff - LinkedIn white */
+    --secondary: 208 100% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 208 100% 35%; /* #0077B5 - LinkedIn blue */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 90%;
+    --input: 0 0% 96%;
+    --ring: 208 100% 35%; /* #0077B5 - LinkedIn blue */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 10%; /* Dark background */
+    --foreground: 0 0% 95%; /* Light text */
+    --card: 0 0% 15%; /* Dark card */
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 208 100% 45%; /* Lighter LinkedIn blue for dark mode */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 208 100% 35%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 208 100% 45%; /* Lighter LinkedIn blue for dark mode */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 25%;
+    --input: 0 0% 20%;
+    --ring: 208 100% 45%; /* Lighter LinkedIn blue for dark mode */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
