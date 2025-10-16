@@ -77,9 +77,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              "name": "TempDoc",
-              "description": "Free online rich text editor with advanced copy functionality that preserves formatting in WhatsApp, Telegram, LinkedIn, and other apps.",
-              "url": "https://tempdoc.app",
+              "name": "LinkedIn Post Formatter",
+              "description": "Free online rich text editor specifically designed for creating professional LinkedIn posts with advanced copy functionality that preserves formatting.",
+              "url": "https://linkedinpostformatter.app",
               "applicationCategory": "UtilityApplication",
               "operatingSystem": "Web Browser",
               "offers": {
@@ -89,8 +89,8 @@ export default function RootLayout({
               },
               "featureList": [
                 "Rich text editing with bold, italic, underline, strikethrough",
-                "Smart copy functionality for WhatsApp formatting",
-                "Unicode text formatting for social media",
+                "Smart copy functionality for LinkedIn formatting",
+                "Professional LinkedIn post formatting",
                 "No registration required",
                 "Dark and light theme support",
                 "Auto-save to localStorage"
@@ -98,7 +98,7 @@ export default function RootLayout({
               "screenshot": "/logo.png",
               "author": {
                 "@type": "Organization",
-                "name": "TempDoc"
+                "name": "LinkedIn Post Formatter"
               }
             })
           }}
